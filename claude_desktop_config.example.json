@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "terminal": {
+      "command": "uv",
+      "args": ["--directory", "C:\\path\\to\\terminal_server", "run", "terminal.py"]
+    },
+    "terminal-docker": {
+      "command": "docker",
+      "args": ["run", "-i", "--rm", "--init", "mcp-terminal", "python", "terminal.py"]
+    }
+  }
+}
