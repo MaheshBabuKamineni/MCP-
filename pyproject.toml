@@ -11,4 +11,5 @@ dependencies = [
 [tool.uv.workspace]
 members = [
     "cleints/mcp-client",
+    "cleints/MCP-CLIENT 2",
 ]

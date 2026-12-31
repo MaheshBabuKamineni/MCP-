@@ -5,6 +5,7 @@ WORKDIR /app
 # Install dependencies first, so code changes don't reinstall them
 COPY pyproject.toml uv.lock ./
 COPY cleints/mcp-client/pyproject.toml cleints/mcp-client/
+COPY ["cleints/MCP-CLIENT 2/pyproject.toml", "cleints/MCP-CLIENT 2/"]
 RUN uv sync --locked --all-packages --no-dev --no-install-workspace
 
 # Copy the server and the client
